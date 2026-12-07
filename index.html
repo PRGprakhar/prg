@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prakhar Raj Gupta | Data Engineer</title>
+<meta name="description" content="Prakhar Raj Gupta — Data Engineer portfolio">
+<style>
+:root{--bg:#0b1220;--card:#121d30;--text:#e8eef8;--muted:#a9b7ca;--blue:#62b0ff;--line:#263650}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,Segoe UI,sans-serif}
+.wrap{width:min(1020px,calc(100% - 36px));margin:auto}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+header{padding:72px 0 48px;border-bottom:1px solid var(--line)}.eyebrow{color:var(--blue);letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;font-weight:700}
+h1{font-size:clamp(2.6rem,7vw,4.6rem);line-height:1.05;margin:12px 0;letter-spacing:-.04em}h2{font-size:1.7rem;margin:0 0 18px}h3{margin:0 0 8px}
+.lead,.muted{color:var(--muted)}.lead{font-size:1.15rem;max-width:760px}.actions,.tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.btn{border:1px solid var(--line);border-radius:9px;padding:9px 14px;font-weight:650}.primary{background:var(--blue);color:#07111f}
+nav{position:sticky;top:0;background:#0b1220ee;border-bottom:1px solid var(--line)}nav .wrap{display:flex;gap:20px;overflow:auto;padding:12px 0;white-space:nowrap}nav a{color:var(--muted)}
+section{padding:48px 0;border-bottom:1px solid var(--line)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:19px;margin-bottom:14px}.tag{background:#1b2a42;border:1px solid #2a4161;border-radius:99px;padding:3px 10px;font-size:.82rem;color:#c9dcf4}
+ul{padding-left:20px;color:var(--muted)}footer{padding:28px 0;color:var(--muted)}@media(max-width:680px){.grid{grid-template-columns:1fr}header{padding-top:50px}}
+</style></head><body>
+<header><div class="wrap"><div class="eyebrow">Data Engineer · Portfolio</div><h1>Prakhar Raj Gupta</h1>
+<p class="lead">I build reliable, scalable data pipelines and transform raw data into trusted, analytics-ready datasets. My focus areas include cloud data engineering, SQL/Python transformations, BigQuery and PySpark.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore projects</a><a class="btn" href="resume.pdf">Download resume</a><a class="btn" href="https://github.com/">GitHub</a><a class="btn" href="https://www.linkedin.com/">LinkedIn</a></div>
+<p class="muted">Noida, India · Data Engineering</p></div></header>
+<nav><div class="wrap"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></div></nav>
+<main class="wrap">
+<section id="about"><h2>About me</h2><p class="muted">Data Engineer with 5+ years of experience across data ingestion, ETL/ELT development, data transformation and analytics platforms. Experienced in ingesting data from APIs and SFTP, processing it with Python/PySpark, and publishing analytics-ready datasets in BigQuery.</p><p class="muted">I enjoy improving data reliability and performance through repeatable transformations, data-quality checks, pipeline optimization and dependable datasets for business users.</p></section>
+<section id="skills"><h2>Technical skills</h2><div class="grid">
+<div class="card"><h3>Programming & query</h3><div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">PySpark</span><span class="tag">R</span></div></div>
+<div class="card"><h3>Cloud & platforms</h3><div class="tags"><span class="tag">GCP</span><span class="tag">BigQuery</span><span class="tag">GCS</span><span class="tag">Dataproc</span><span class="tag">Dataflow</span></div></div>
+<div class="card"><h3>Pipeline & orchestration</h3><div class="tags"><span class="tag">ETL/ELT</span><span class="tag">Airflow</span><span class="tag">dbt</span><span class="tag">REST APIs</span><span class="tag">SFTP</span></div></div>
+<div class="card"><h3>Analytics & delivery</h3><div class="tags"><span class="tag">Data Warehousing</span><span class="tag">Data Quality</span><span class="tag">Tableau</span><span class="tag">Looker</span><span class="tag">Power BI</span><span class="tag">Git</span></div></div>
+</div></section>
+<section id="projects"><h2>Featured projects</h2><div class="grid">
+<article class="card"><h3>Supply Chain Data Pipeline & Forecasting on GCP</h3><p class="muted">End-to-end supply-chain ingestion from SFTP and REST APIs into GCS, transformation with Dataproc/PySpark, and analytics-ready publishing in BigQuery.</p><ul><li>Built ingestion and transformation stages.</li><li>Applied SQL/PySpark business rules and data-quality checks.</li><li>Supported SARIMA/BATS time-series forecasting.</li><li>Contributed to forecast accuracy improvement from ~69% to above 80%.</li></ul><div class="tags"><span class="tag">GCP</span><span class="tag">PySpark</span><span class="tag">BigQuery</span><span class="tag">Python</span></div><p class="muted">Add a sanitized architecture diagram and public repository link.</p></article>
+<article class="card"><h3>API-to-Cloud Ingestion Pipeline</h3><p class="muted">Portfolio build: extract paginated API data with Python, store raw JSON in S3, validate and transform records, and load curated warehouse tables.</p><ul><li>Authentication, pagination, retries and rate limits.</li><li>Incremental extraction and watermarks.</li><li>Raw and processed data layers.</li><li>Reconciliation checks and logging.</li></ul><div class="tags"><span class="tag">Python</span><span class="tag">REST API</span><span class="tag">AWS S3</span><span class="tag">SQL</span></div><p class="muted">Add the repository link after implementing the project.</p></article>
+<article class="card"><h3>SQL Analytics Practice</h3><p class="muted">Practical SQL patterns: joins, aggregations, CTEs, deduplication, window functions, running totals, moving averages and gaps-and-islands.</p><div class="tags"><span class="tag">SQL</span><span class="tag">BigQuery</span><span class="tag">Window functions</span></div><p class="muted">Link your SQL practice repository here.</p></article>
+<article class="card"><h3>Data Quality & Pipeline Monitoring</h3><p class="muted">Portfolio build: reusable checks for row counts, nulls, duplicates, referential integrity, late data and source-to-target reconciliation.</p><div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Airflow</span></div><p class="muted">Link your implementation here.</p></article>
+</div></section>
+<section id="experience"><h2>Professional experience</h2>
+<div class="card"><h3>Senior Data Engineer · LTIMindtree</h3><p class="muted">GCP · Supply-chain data engineering</p><ul><li>Developed ingestion and transformation workflows using GCS, Dataproc, PySpark and BigQuery.</li><li>Integrated SFTP and REST API data sources.</li><li>Implemented business transformations, validation and pipeline optimizations.</li><li>Supported forecasting workflows and migration of R processing to Python/PySpark.</li></ul></div>
+<div class="card"><h3>Senior Data Engineer (Contract) · Sage IT</h3><p class="muted">BigQuery data pipelines</p><ul><li>Worked on BigQuery pipelines and SQL-based transformations.</li></ul></div>
+<div class="card"><h3>Associate Data Analyst L2 · Publicis Groupe</h3><p class="muted">Data automation · Analytics</p><ul><li>Built Python ingestion from APIs/SFTP into BigQuery.</li><li>Worked with Airflow, dbt and Dataflow to automate workflows.</li><li>Supported dataset migrations and Tableau/Looker reporting.</li></ul></div>
+<div class="card"><h3>Analyst · IDC Technologies</h3><p class="muted">SQL · Python · Reporting</p><ul><li>Worked on SQL transformations and Python reporting automation.</li></ul></div>
+<p class="muted">Verify exact employment dates and titles against your latest resume before publishing.</p></section>
+<section id="certifications"><h2>Certifications & education</h2><div class="grid">
+<div class="card"><h3>Google Cloud Certified – Professional Data Engineer</h3><p class="muted">Google Cloud</p></div>
+<div class="card"><h3>Post Graduate Program in Machine Learning</h3><p class="muted">Great Learning</p></div>
+<div class="card"><h3>Bachelor of Engineering</h3><p class="muted">Rajiv Gandhi Proudyogiki Vishwavidyalaya, Indore</p></div>
+</div></section>
+<section id="contact"><h2>Let's connect</h2><p class="muted">Interested in Data Engineer and Analytics Engineer opportunities involving cloud data platforms, SQL/Python engineering, scalable pipelines and analytics-ready data products.</p><div class="actions"><a class="btn primary" href="mailto:YOUR_EMAIL@example.com">Email me</a><a class="btn" href="https://www.linkedin.com/">LinkedIn</a><a class="btn" href="https://github.com/">GitHub</a></div><p class="muted">Replace placeholder links/email and upload your resume as <code>resume.pdf</code>.</p></section>
+</main><footer><div class="wrap">© <span id="yr"></span> Prakhar Raj Gupta · Hosted on GitHub Pages</div></footer><script>document.getElementById('yr').textContent=new Date().getFullYear()</script>
+</body></html>
